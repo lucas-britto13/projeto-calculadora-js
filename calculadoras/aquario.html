@@ -1,0 +1,64 @@
+<!-- Define o padrão HTML5 -->
+<!DOCTYPE html>
+
+<!-- Define o idioma da página -->
+<html lang="pt-BR">
+
+<head>
+  <!-- Permite acentuação correta -->
+  <meta charset="UTF-8">
+
+  <!-- Responsividade -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Título da aba -->
+  <title>Volume de Aquário</title>
+
+<!-- Importa o CSS da aplicação -->
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Título da calculadora -->
+  <h1>Calculadora de Volume de Aquário</h1>
+
+  <!-- Campo para comprimento -->
+  <p>Comprimento (cm):</p>
+  <input type="number" id="comprimento">
+
+  <!-- Campo para largura -->
+  <p>Largura (cm):</p>
+  <input type="number" id="largura">
+
+  <!-- Campo para altura -->
+  <p>Altura (cm):</p>
+  <input type="number" id="altura">
+
+  <!-- Botão para calcular -->
+  <br><br>
+  <button>Calcular</button>
+
+  <!-- Área onde o resultado será exibido -->
+  <p id="resultado"></p>
+
+  <!-- Link para voltar ao menu principal -->
+<p>
+  <!-- Como este arquivo está dentro da pasta calculadoras, usamos ../ para voltar uma pasta -->
+  <a href="../index.html">Voltar ao menu principal</a>
+</p>
+
+</div>
+
+ <!-- Importa primeiro as funções reutilizáveis -->
+<script src="../js/utils.js"></script>
+
+<!-- Importa depois a lógica específica da calculadora de aquário -->
+<script src="../js/aquario.js"></script>
+
+
+</body>
+</html>

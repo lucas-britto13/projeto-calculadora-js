@@ -1,0 +1,58 @@
+<!-- Define o padrão HTML5 -->
+<!DOCTYPE html>
+
+<!-- Define idioma -->
+<html lang="pt-BR">
+
+<head>
+  <!-- Permite acentuação -->
+  <meta charset="UTF-8">
+
+  <!-- Responsividade -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Título da aba -->
+  <title>Cálculo de IMC</title>
+
+  <!-- Importa o CSS da aplicação -->
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">  
+
+  <!-- Título principal -->
+  <h1>Calculadora de IMC</h1>
+
+  <!-- Campo de peso -->
+  <p>Peso (kg):</p>
+  <input type="number" id="peso">
+
+  <!-- Campo de altura -->
+  <p>Altura (m):</p>
+  <input type="number" step="0.01" id="altura">
+
+  <!-- Botão -->
+  <br><br>
+  <button>Calcular</button>
+
+  <!-- Resultado -->
+  <p id="resultado"></p>
+
+  <!-- Voltar ao menu -->
+  <p>
+    <a href="../index.html">Voltar ao menu principal</a>
+  </p>
+
+</div>
+
+<!-- Importa funções reutilizáveis -->
+<script src="../js/utils.js"></script>
+
+<!-- Importa lógica da calculadora de IMC -->
+<script src="../js/imc.js"></script>
+
+</body>
+</html>

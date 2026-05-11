@@ -1,0 +1,58 @@
+<!-- Define que o documento usa HTML5 -->
+<!DOCTYPE html>
+
+<!-- Início do HTML com idioma em português do Brasil -->
+<html lang="pt-BR">
+
+<head>
+  <!-- Permite acentos e caracteres especiais -->
+  <meta charset="UTF-8">
+
+  <!-- Ajusta a página para diferentes tamanhos de tela -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Título exibido na aba do navegador -->
+  <title>Consumo de Combustível</title>
+
+<!-- Importa o CSS da aplicação -->
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Título principal da calculadora -->
+  <h1>Calculadora de Consumo de Combustível</h1>
+
+  <!-- Campo para informar a distância percorrida -->
+  <p>Distância percorrida (km):</p>
+  <input type="number" id="distancia">
+
+  <!-- Campo para informar os litros consumidos -->
+  <p>Combustível consumido (litros):</p>
+  <input type="number" id="litros">
+
+  <!-- Botão que será usado para calcular -->
+  <br><br>
+  <button>Calcular</button>
+
+  <!-- Local onde o resultado será exibido -->
+  <p id="resultado"></p>
+
+  <!-- Link para voltar ao menu principal -->
+  <p>
+    <a href="../index.html">Voltar ao menu principal</a>
+  </p>
+
+</div>
+
+<!-- Importa funções reutilizáveis -->
+<script src="../js/utils.js"></script>
+
+<!-- Importa lógica da calculadora -->
+<script src="../js/combustivel.js"></script>
+
+</body>
+</html>

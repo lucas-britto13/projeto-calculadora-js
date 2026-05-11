@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conta de Luz</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Calculadora de Conta de Luz</h1>
+
+    <p>Consumo total (kWh):</p>
+    <input type="number" id="consumo">
+
+    <p>Valor da tarifa por kWh (R$):</p>
+    <input type="number" id="tarifa" step="0.01">
+
+    <button>Calcular</button>
+
+    <p id="resultado"></p>
+
+    <p>
+      <a href="../index.html">Voltar ao menu principal</a>
+    </p>
+
+  </div>
+
+  <script src="../js/utils.js"></script>
+  <script src="../js/luz.js"></script>
+
+</body>
+
+</html>
